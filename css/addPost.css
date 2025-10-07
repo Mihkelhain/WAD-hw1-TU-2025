@@ -1,0 +1,121 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 99.5vw;
+    background-color: lightgrey;
+    padding: 0 20px;
+    box-sizing: border-box;
+    border-radius: 7px;
+    margin: 0 auto;
+    margin-top: 0.5vh;
+}
+
+.nav-left a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: black;
+    padding: 5px 10px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-left a:hover {
+    color: blue;
+    border-radius: 4px;
+}
+
+.nav-right .avatar {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 5dvh;
+    width: 50dvw;
+    height: auto;
+    background-color: lightgray;
+    border-radius: 7px;
+
+}
+
+.textplusfield {
+    height: auto;
+    width: auto;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.5rem;
+    margin-top: 8%;
+}
+
+.postfield {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.postfield textarea {
+    resize: none;
+    width: 25vw;
+    height: 10dvh;
+    margin-bottom: 12%;
+    border: none;
+}
+
+#choosefile {
+    height: 3dvh;
+    width: 20dvw;
+    font-size: clamp(8px, 2vw, 14px);
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: darkgray;
+    color: white;
+    letter-spacing: 0.5px;
+}
+
+.postboxtext {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.postboxtext h4 {
+    align-self: self-end;
+    font-size: clamp(10px, 2vw, 14px);
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+
+.submit {
+    display: flex;
+    margin-top: 20%;
+    margin-bottom: 15%;
+    justify-content: center;
+}
+
+.submit button {
+    height: 3dvh;
+    width: 20dvw;
+    font-size: clamp(8px, 2vw, 14px);
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(2, 20, 121);
+    color: white;
+    letter-spacing: 0.5px;
+}

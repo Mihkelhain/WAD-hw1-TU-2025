@@ -1,0 +1,117 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    width: 99.5vw;
+    background-color: lightgrey;
+    padding: 0 20px;
+    box-sizing: border-box;
+    border-radius: 7px;
+    margin: 0 auto;
+    margin-top: 0.5vh;
+}
+
+.nav-left a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: black;
+    padding: 5px 10px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-left a:hover {
+    color: blue;
+    border-radius: 4px;
+}
+
+.nav-right .avatar {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+.login_main {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 5dvh;
+    width: 50dvw;
+    height: auto;
+    background-color: lightgray;
+    border-radius: 7px;
+
+}
+
+body {
+
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+
+}
+
+.form {
+    display: flex;
+    gap: 1vh;
+    flex-direction: column;
+}
+
+.login_welcome_text::first-line {
+
+    font-size: 1.8vh;
+
+}
+
+.login_main a {
+    color: rgb(52, 197, 241);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.login_welcome_text>p {
+    font-weight: 700;
+
+}
+
+.login_welcome_text+form {
+    margin-bottom: 2vh;
+
+}
+
+.form~.forget:hover a {
+    color: blue;
+}
+
+.login_welcome_text:hover a {
+    color: blue;
+
+}
+
+.form input {
+    border: 0;
+    height: 3vh;
+    width: 25vw;
+}
+
+.form button {
+    letter-spacing: 0.5px;
+    font-family: 'Courier New', Courier, monospace;
+    border: 0;
+    height: 3vh;
+    width: 17vw;
+    align-self: center;
+    background-color: rgb(2, 20, 121);
+    color: white;
+}
+
+.forget {
+    padding-bottom: 3vh;
+}
