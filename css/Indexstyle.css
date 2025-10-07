@@ -5,24 +5,28 @@
     display: flex;
     flex-direction: column;
 }
+
 #main-header {
     background-color: lightgrey;
     padding: 1rem 0;
     border-radius: 20px;
 }
+
 .container {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
-#loginBut{
+
+#loginBut {
     color: pink;
     margin-right: 0px;
-  margin-left: auto;
-  max-width: 50px;
-  max-height: 50px;
-  margin-right: 1rem;   
+    margin-left: auto;
+    max-width: 50px;
+    max-height: 50px;
+    margin-right: 1rem;
 }
+
 .topLine {
     display: flex;
     justify-content: space-between;
@@ -36,17 +40,19 @@ header {
     padding: 1rem 0;
     border-bottom: 1px solid #e0e0e0;
 }
-#posterProf{
-   max-width: 30px;
+
+#posterProf {
+    max-width: 30px;
     max-height: 30px;
 }
+
 .feed {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: 1.5rem;
-    flex: 1;
+    flex-direction: row;
+    justify-content: space-between;
+
+    gap: 2.5rem;
+
     padding: 2rem 0;
 }
 
@@ -57,41 +63,50 @@ header {
     border-radius: 8px;
     padding: 1rem;
     background-color: lightgrey;
-    width: 40%;
+    width: auto;
 }
-#likeImg{
+
+#likeImg {
     max-width: 50px;
     max-height: 50px;
 }
+
 .post .post-content {
     margin: 1rem 0;
 }
-.post > .post-date {
+
+.post>.post-date {
     font-size: 0.875rem;
     color: #666;
     margin-bottom: 0.5rem;
 }
-.post-date + .post-content {
+
+.post-date+.post-content {
     margin-top: 0.5rem;
 }
-.post-date ~ .post-footer {
+
+.post-date~.post-footer {
     margin-top: 1rem;
     padding-top: 1rem;
     border-top: 1px solid #f0f0f0;
 }
+
 .post-content::first-line {
     font-weight: bold;
     color: #333;
 }
+
 .homeButton {
     background-color: lightgrey;
     color: black;
     border: none;
-    font-size: 30px ;
+    font-size: 30px;
 }
+
 .homeButton:hover {
-    background-color: white ;
+    background-color: white;
 }
+
 .addPost {
     background-color: lightgrey;
     color: black;
@@ -102,6 +117,7 @@ header {
 .addPost:hover {
     background-color: white;
 }
+
 .post-image {
     max-width: 100%;
     height: auto;
@@ -113,63 +129,89 @@ header {
     display: flex;
     gap: 1rem;
 }
+
 .post-footer span {
     color: #666;
     cursor: pointer;
     padding: 0.25rem 0.5rem;
     border-radius: 4px;
 }
+
 footer {
     background-color: lightgrey;
     padding: 2rem;
     text-align: center;
     margin-top: auto;
 }
+
 @media (max-width: 768px) {
     .container {
         padding: 0 10px;
     }
+
     header {
         flex-direction: column;
         gap: 1rem;
         padding: 1rem;
     }
-    
+
     .feed {
         padding: 1rem 0;
         gap: 1rem;
     }
+
     .post {
         padding: 0.75rem;
         margin: 0.5rem 0;
     }
-    
+
     .post-footer {
         justify-content: space-around;
     }
-    
+
     .homeButton {
         font-size: 1.25rem;
-    } 
+    }
+
     .addPost {
         width: 100%;
         padding: 0.75rem;
     }
-    #loginBut{
+
+    #loginBut {
         margin-left: 0 !important;
-    }}
+    }
+}
+
 @media (max-width: 480px) {
     .container {
         padding: 0 5px;
     }
+
     .post {
         border-radius: 4px;
         padding: 0.5rem;
     }
+
     .post-footer span {
         font-size: 0.875rem;
         padding: 0.5rem;
         flex: 1;
         text-align: center;
     }
+}
+
+.post1,
+.post3 {
+    background-color: lightgray;
+    height: auto;
+    width: 30%;
+    border-radius: 7px;
+}
+
+.mainpost {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
 }
