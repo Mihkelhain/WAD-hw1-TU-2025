@@ -29,9 +29,11 @@
 
 .topLine {
     display: flex;
-    justify-content: space-between;
+    /*justify-content: space-between;*/
     align-items: center;
     width: 100%;
+    gap: 10px;
+    margin-bottom: 5px;
 }
 
 header {
@@ -67,8 +69,8 @@ header {
 }
 
 #likeImg {
-    max-width: 50px;
-    max-height: 50px;
+    max-width: 30px;
+    max-height: 30px;
 }
 
 .post .post-content {
@@ -91,9 +93,30 @@ header {
     border-top: 1px solid #f0f0f0;
 }
 
+.post-date {
+    margin-left: auto;
+    /* kuupäev paremale */
+    font-size: 0.9em;
+    color: gray;
+}
+
 .post-content::first-line {
     font-weight: bold;
     color: #333;
+}
+
+.post-content p {
+    font-size: 1.1em;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+
+.post-image {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    margin-bottom: 5px;
 }
 
 .homeButton {
@@ -128,6 +151,11 @@ header {
 .post-footer {
     display: flex;
     gap: 1rem;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 5px;
+    gap: 5px;
+
 }
 
 .post-footer span {
@@ -135,6 +163,7 @@ header {
     cursor: pointer;
     padding: 0.25rem 0.5rem;
     border-radius: 4px;
+
 }
 
 footer {
@@ -181,6 +210,15 @@ footer {
     #loginBut {
         margin-left: 0 !important;
     }
+
+    .post1,
+    .post3 {
+        display: none;
+    }
+
+    .mainpost {
+        width: 100%;
+    }
 }
 
 @media (max-width: 480px) {
@@ -205,7 +243,7 @@ footer {
 .post3 {
     background-color: lightgray;
     height: auto;
-    width: 30%;
+    width: 15%;
     border-radius: 7px;
 }
 
@@ -214,4 +252,13 @@ footer {
     flex-direction: column;
     justify-content: center;
     gap: 1em;
+}
+
+.author {
+    font-weight: bold;
+}
+
+.likes-count {
+    font-size: 1em;
+    align-self: self-end;
 }

@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "author": "Mari Maasikas",
+        "avatar": "images/avatarfemale.png",
+        "postImage": "images/post1.jpg",
+        "date": "2025-11-01",
+        "text": "Lõpetasin just oma esimese Javascript porjekti - uhke tunne!",
+        "likes": 120
+    },
+    {
+        "id": 2,
+        "author": "Marko Lepp",
+        "avatar": "images/avatarmale.png",
+        "postImage": "images/post2.jpg",
+        "date": "2025-11-01",
+        "text": "Kaunis päikeseloojang mere ääres",
+        "likes": 98
+    },
+    {
+        "id": 3,
+        "author": "Laura Kask",
+        "avatar": "images/avatarfemale.png",
+        "postImage": "images/post3.jpg",
+        "date": "2025-11-02",
+        "text": "Kohvi + kood - täiuslik hommik ☕💻",
+        "likes": 143
+    },
+    {
+        "id": 4,
+        "author": "Peeter Tamm",
+        "avatar": "images/avatarmale.png",
+        "postImage": "images/post4.jpg",
+        "date": "2025-11-02",
+        "text": "Matkama see nädalavahetus - ei jõua ära oodata, et saaks loodusesse!",
+        "likes": 77
+    },
+    {
+        "id": 5,
+        "author": "Brianna Kuusk",
+        "avatar": "images/avatarfemale.png",
+        "postImage": "images/post5.jpg",
+        "date": "2025-11-02",
+        "text": "Proovisin ise kodus teha sushit 🍣 tuli paremini välja kui lootsin!",
+        "likes": 156
+    },
+    {
+        "id": 6,
+        "author": "Alice Sarapuu",
+        "avatar": "images/avatarfemale.png",
+        "postImage": "null",
+        "date": "2025-11-03",
+        "text": "Sõpradega nädalavahetusel välja - tuleb raju!",
+        "likes": 85
+    },
+    {
+        "id": 7,
+        "author": "Marko Lepp",
+        "avatar": "images/avatarmale.png",
+        "postImage": "images/post7.jpg",
+        "date": "2025-11-03",
+        "text": "Kui su kass otsustab, et su läpakas on tema uus voodi 😹",
+        "likes": 204
+    },
+    {
+        "id": 8,
+        "author": "Laura Kask",
+        "avatar": "images/avatarfemale.png",
+        "postImage": "images/post8.jpg",
+        "date": "2025-11-03",
+        "text": "Finally tried bungee jumping — why didn’t I do this earlier?",
+        "likes": 134
+    },
+    {
+        "id": 9,
+        "author": "Peeter Tamm",
+        "avatar": "images/avatarmale.png",
+        "postImage": "null",
+        "date": "2025-11-03",
+        "text": "Small steps every day lead to big progress.",
+        "likes": 88
+    },
+    {
+        "id": 10,
+        "author": "Brianna Kuusk",
+        "avatar": "images/avatarfemale.png",
+        "postImage": "images/post10.jpg",
+        "date": "2025-11-04",
+        "text": "Uskumatu, et juba on november 🎃🍂",
+        "likes": 175
+    }
+]
