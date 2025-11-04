@@ -6,17 +6,26 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <title>WAD Homework</title>
     <link rel="stylesheet" href="css/Indexstyle.css">
+    <link rel="stylesheet" href="css/header.css">
 </head>
 
 <body>
 
     <div class="container">
         <header id="main-header">
-            <button class="homeButton">Home</button>
-            <button class="addPost" onclick="location.href='addPost.html'">Add Post</button>
-            <input id="loginBut" type="image" src="images/profilepic.png" onclick="location.href='login.html'" />
-        </header>
-
+    <div class="header-left">
+        <button class="homeButton" onclick="location.href='index.html'">Home</button>
+        <button class="addPost" onclick="location.href='addPost.html'">Add Post</button>
+    </div>
+    <div class="profileContain">
+        <input id="profilePic" class="profilePic" type="image" src="images/profilepic.png" />
+        <div class="dropdownMenu hidden">
+            <div class="dropDownItem userName">John Doe</div>
+            <div class="dropDownItem userName">john.doe@ut.ee</div>
+            <div class="dropDownItem logout">logout</div>
+        </div>
+    </div>
+</header>
         <div class="feed">
             <div class="post1"></div>
             <div class="mainpost"></div>

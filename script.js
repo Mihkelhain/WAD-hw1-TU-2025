@@ -67,3 +67,24 @@ fetch("posts.json")
         });
     })
     .catch(error => console.error("Error fetching JSON:", error));
+
+// ---------------- HEADER JAVASCRIPT -----------------------
+document.addEventListener('DOMContentLoaded', function() {
+    const profilePic = document.getElementById('profilePic');
+    const dropdownMenu = document.querySelector('.dropdownMenu');
+    profilePic.addEventListener('click', function(e) {
+        e.stopPropagation();
+        dropdownMenu.classList.toggle('hidden');
+    });
+    dropdownMenu.addEventListener('click', function(e) {
+        e.stopPropagation();
+    });
+    
+    // UNCOMPLETED LOGOUT BLOCK
+    const logoutItem = document.querySelector('.logout');
+    logoutItem.addEventListener('click', function() {
+        console.log('clicked logout');
+        window.location.replace("login.html");
+        //TODO ADD LOGIC FOR LOGGING OUT
+    });
+});

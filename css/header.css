@@ -1,0 +1,45 @@
+#main-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.header-left {
+    display:flex;
+    gap:10px;
+}
+.profileContain {
+    position:relative;
+    display:inline-block;
+    margin-right:10px;
+}
+.profilePic {
+    cursor:pointer;
+    width:40px;
+    height:40px;
+    border-radius: 50%;
+}   
+.dropdownMenu {
+    position:absolute;
+    top:100%;
+    right:0;
+    background:lightgrey;
+    border-radius:4px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    min-width:200px;
+    z-index:1000;
+    margin-top:5px;
+}
+.dropDownItem {
+    padding:10px 15px;
+    cursor:pointer;
+}
+.dropDownItem:hover {
+    background-color:#FFFFFF;
+}
+.dropDownItem.logout {
+    color:black;
+    border-bottom:none;
+}
+.hidden {
+    display:none;
+}
