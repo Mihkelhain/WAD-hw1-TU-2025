@@ -1,7 +1,18 @@
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
 #main-header {
     display:flex;
     justify-content:space-between;
     align-items:center;
+    background-color: lightgrey;
+    padding: 1rem 0;
+     border-radius: 20px;
 }
 .header-left {
     display:flex;
@@ -42,4 +53,24 @@
 }
 .hidden {
     display:none;
+}
+.homeButton {
+  background-color: lightgrey;
+  color: black;
+  border: none;
+  font-size: 30px;
+}
+
+.homeButton:hover {
+    background-color: white;
+}
+@media (max-width: 768px) { 
+        .homeButton {
+        font-size: 1.25rem;
+    }
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
 }

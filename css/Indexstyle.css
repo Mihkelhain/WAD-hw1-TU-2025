@@ -5,13 +5,6 @@
     display: flex;
     flex-direction: column;
 }
-
-#main-header {
-    background-color: lightgrey;
-    padding: 1rem 0;
-    border-radius: 20px;
-}
-
 .container {
     display: flex;
     flex-direction: column;
@@ -34,13 +27,6 @@
     width: 100%;
     gap: 10px;
     margin-bottom: 5px;
-}
-
-header {
-    display: flex;
-    align-items: center;
-    padding: 1rem 0;
-    border-bottom: 1px solid #e0e0e0;
 }
 
 #posterProf {
@@ -119,17 +105,6 @@ header {
     margin-bottom: 5px;
 }
 
-.homeButton {
-    background-color: lightgrey;
-    color: black;
-    border: none;
-    font-size: 30px;
-}
-
-.homeButton:hover {
-    background-color: white;
-}
-
 .addPost {
     background-color: lightgrey;
     color: black;
@@ -177,13 +152,6 @@ footer {
     .container {
         padding: 0 10px;
     }
-
-    header {
-        flex-direction: column;
-        gap: 1rem;
-        padding: 1rem;
-    }
-
     .feed {
         padding: 1rem 0;
         gap: 1rem;
@@ -196,10 +164,6 @@ footer {
 
     .post-footer {
         justify-content: space-around;
-    }
-
-    .homeButton {
-        font-size: 1.25rem;
     }
 
     .addPost {

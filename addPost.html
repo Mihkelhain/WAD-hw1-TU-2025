@@ -6,19 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Add Post</title>
     <link rel="stylesheet" href="css/addPost.css">
+    <link rel="stylesheet" href="css/header.css">
+</head>
 </head>
 
 <body>
-
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="nav-left">
-            <a href="index.html">Home</a>
+    <header id="main-header">
+    <div class="header-left">
+        <button class="homeButton" onclick="location.href='index.html'">Home</button>
+    </div>
+    <div class="profileContain">
+        <input id="profilePic" class="profilePic" type="image" src="images/profilepic.png" />
+        <div class="dropdownMenu hidden">
+            <div class="dropDownItem userName">John Doe</div>
+            <div class="dropDownItem userName">john.doe@ut.ee</div>
+            <div class="dropDownItem logout">logout</div>
         </div>
-        <div class="nav-right">
-            <img src="images/profilepic.png" alt="Avatar" class="avatar">
-        </div>
-    </nav>
+    </div>
+</header>
 
     <div class="content">
         <form id="postform" action="index.html">
@@ -43,7 +48,7 @@
         </form>
     </div>
 
-
+<script src="script.js"></script>
 
 
 </body>
